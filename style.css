@@ -77,7 +77,8 @@ ul {
 img {
     margin-top: 10px;
     border-radius: 10px;
-    width: 50%;
+    width: auto;
+    height: auto:
 }
 
 h3{
